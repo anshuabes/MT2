@@ -1,0 +1,136 @@
+
+/* Basic page design */
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    border: 2px solid #17395c;
+}
+
+/* Header design */
+header {
+    background-color: #102f53;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+header h2 {
+    margin: 0;
+}
+
+header p {
+    font-size: 12px;
+    color: lightgray;
+}
+
+/* Top navigation bar */
+.topbar {
+    background-color: #193957;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.topbar input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Menu design */
+nav {
+    background-color: #245780;
+    display: flex;
+    justify-content: center;
+    padding: 12px;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: yellow;
+}
+
+/* Main section */
+.main {
+    background-color: #d9e8f5;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main h1 {
+    color: #17395c;
+    font-size: 32px;
+}
+
+.main p {
+    color: #555;
+}
+
+button {
+    background-color: #e9ad00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Shopping bags */
+.bags {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.bag {
+    width: 55px;
+    height: 90px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.blue {
+    background-color: #2698b5;
+}
+
+.red {
+    background-color: tomato;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    .topbar {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bags {
+        margin-top: 20px;
+    }
+}
